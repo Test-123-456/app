@@ -1,14 +1,26 @@
 {
-  "updatedAt": "2026-12-01T20:43:01.709Z",
-  "date": "2026-12-01",
+  "updatedAt": "2026-12-03T01:54:26.492Z",
+  "date": "2026-12-03",
   "uploadTimes": [
     {
       "city": "Sheikhupura",
-      "time": "00:44"
+      "time": "00:42"
     },
     {
       "city": "Lahore",
-      "time": "01:23"
+      "time": "03:20"
+    },
+    {
+      "city": "Chakwal",
+      "time": "05:50"
+    },
+    {
+      "city": "Gujranwala",
+      "time": "06:48"
+    },
+    {
+      "city": "Sahiwal",
+      "time": "06:50"
     }
   ]
 }
