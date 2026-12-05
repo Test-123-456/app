@@ -1,26 +1,338 @@
 {
-  "updatedAt": "2026-12-03T01:54:26.492Z",
-  "date": "2026-12-03",
+  "updatedAt": "2026-12-05T11:43:29.947Z",
+  "date": "2026-12-05",
   "uploadTimes": [
     {
       "city": "Sheikhupura",
-      "time": "00:42"
+      "time": "00:57"
     },
     {
       "city": "Lahore",
-      "time": "03:20"
+      "time": "02:10"
     },
     {
       "city": "Chakwal",
-      "time": "05:50"
+      "time": "05:49"
     },
     {
-      "city": "Gujranwala",
-      "time": "06:48"
+      "city": "TTSingh",
+      "time": "06:21"
     },
     {
       "city": "Sahiwal",
-      "time": "06:50"
+      "time": "06:45"
+    },
+    {
+      "city": "Gujranwala",
+      "time": "07:04"
+    },
+    {
+      "city": "BahawalPur",
+      "time": "07:05"
+    },
+    {
+      "city": "Mamunkanjan",
+      "time": "07:07"
+    },
+    {
+      "city": "kotmoman",
+      "time": "07:11"
+    },
+    {
+      "city": "Rawalpindi",
+      "time": "07:16"
+    },
+    {
+      "city": "ArifWala",
+      "time": "07:33"
+    },
+    {
+      "city": "Hafizabad",
+      "time": "07:34"
+    },
+    {
+      "city": "Chichawatni",
+      "time": "07:35"
+    },
+    {
+      "city": "Burewala",
+      "time": "07:36"
+    },
+    {
+      "city": "Jhang",
+      "time": "07:44"
+    },
+    {
+      "city": "RahimYarKhan",
+      "time": "07:50"
+    },
+    {
+      "city": "Sraialamgir",
+      "time": "07:50"
+    },
+    {
+      "city": "Kahrorpacca",
+      "time": "07:50"
+    },
+    {
+      "city": "KotAdu",
+      "time": "07:56"
+    },
+    {
+      "city": "RajanPur",
+      "time": "08:01"
+    },
+    {
+      "city": "PakPattan",
+      "time": "08:02"
+    },
+    {
+      "city": "Khanewal",
+      "time": "08:03"
+    },
+    {
+      "city": "Vehari",
+      "time": "08:05"
+    },
+    {
+      "city": "JamPur",
+      "time": "08:06"
+    },
+    {
+      "city": "Chiniot",
+      "time": "08:15"
+    },
+    {
+      "city": "Wazirabad",
+      "time": "08:17"
+    },
+    {
+      "city": "Narowal",
+      "time": "08:18"
+    },
+    {
+      "city": "Abdulhakim",
+      "time": "08:18"
+    },
+    {
+      "city": "Shakargarh",
+      "time": "08:18"
+    },
+    {
+      "city": "Sambrial",
+      "time": "08:19"
+    },
+    {
+      "city": "BahawalNagar",
+      "time": "08:20"
+    },
+    {
+      "city": "MuzafarGhar",
+      "time": "08:21"
+    },
+    {
+      "city": "Gujrat",
+      "time": "08:22"
+    },
+    {
+      "city": "Fortabas",
+      "time": "08:26"
+    },
+    {
+      "city": "Bhakhar",
+      "time": "08:27"
+    },
+    {
+      "city": "GujarKhan",
+      "time": "08:33"
+    },
+    {
+      "city": "Qiladedarsingh",
+      "time": "08:37"
+    },
+    {
+      "city": "AliPurChatta",
+      "time": "08:37"
+    },
+    {
+      "city": "Noshehrawirkan",
+      "time": "08:38"
+    },
+    {
+      "city": "Sargodha",
+      "time": "08:39"
+    },
+    {
+      "city": "Khudian",
+      "time": "08:41"
+    },
+    {
+      "city": "DGKHAN",
+      "time": "08:42"
+    },
+    {
+      "city": "ChackJhumra",
+      "time": "08:43"
+    },
+    {
+      "city": "Shorkot",
+      "time": "08:44"
+    },
+    {
+      "city": "Taunsasharif",
+      "time": "08:51"
+    },
+    {
+      "city": "TALAGANG",
+      "time": "08:52"
+    },
+    {
+      "city": "Jhelum",
+      "time": "08:53"
+    },
+    {
+      "city": "Layyah",
+      "time": "08:57"
+    },
+    {
+      "city": "Sanglahill",
+      "time": "08:58"
+    },
+    {
+      "city": "Nankana",
+      "time": "08:59"
+    },
+    {
+      "city": "HaroonAbad",
+      "time": "09:00"
+    },
+    {
+      "city": "Mianwali",
+      "time": "09:05"
+    },
+    {
+      "city": "Kasur",
+      "time": "09:05"
+    },
+    {
+      "city": "Sialkot",
+      "time": "09:12"
+    },
+    {
+      "city": "Pinanwal",
+      "time": "09:13"
+    },
+    {
+      "city": "Kotradhakishan",
+      "time": "09:16"
+    },
+    {
+      "city": "Lodhran",
+      "time": "09:18"
+    },
+    {
+      "city": "Tandlianwala",
+      "time": "09:19"
+    },
+    {
+      "city": "Multan",
+      "time": "09:21"
+    },
+    {
+      "city": "Hazro",
+      "time": "09:23"
+    },
+    {
+      "city": "PhoolNagar",
+      "time": "09:24"
+    },
+    {
+      "city": "Kalurkot",
+      "time": "09:26"
+    },
+    {
+      "city": "Okara",
+      "time": "09:30"
+    },
+    {
+      "city": "Jahanian",
+      "time": "09:32"
+    },
+    {
+      "city": "Kanganpur",
+      "time": "09:34"
+    },
+    {
+      "city": "Kamalia",
+      "time": "09:38"
+    },
+    {
+      "city": "LiaqatPur",
+      "time": "09:38"
+    },
+    {
+      "city": "DunyaPur",
+      "time": "09:41"
+    },
+    {
+      "city": "Chistian",
+      "time": "09:47"
+    },
+    {
+      "city": "Bhalwal",
+      "time": "09:50"
+    },
+    {
+      "city": "jalalpurpirwala",
+      "time": "09:51"
+    },
+    {
+      "city": "Summandri",
+      "time": "09:52"
+    },
+    {
+      "city": "ShujaAbad",
+      "time": "09:58"
+    },
+    {
+      "city": "Faisalabad",
+      "time": "09:59"
+    },
+    {
+      "city": "Jaranwala",
+      "time": "10:03"
+    },
+    {
+      "city": "PirMahal",
+      "time": "10:04"
+    },
+    {
+      "city": "Minchanabad",
+      "time": "10:17"
+    },
+    {
+      "city": "SadiqAbad",
+      "time": "10:46"
+    },
+    {
+      "city": "Qadirpurrawan",
+      "time": "10:48"
+    },
+    {
+      "city": "Patoki",
+      "time": "11:00"
+    },
+    {
+      "city": "Gojra",
+      "time": "11:07"
+    },
+    {
+      "city": "Phularwan",
+      "time": "11:34"
+    },
+    {
+      "city": "Chunian",
+      "time": "15:50"
     }
   ]
 }

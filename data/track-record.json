@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-12T10:51:05.030Z",
+  "updatedAt": "2026-12-05T11:43:33.523Z",
   "outcomes": [
     {
       "date": "2026-06-02",
@@ -9802,6 +9802,84 @@
       "predictedNet": 6350,
       "actualNet": 6350,
       "spPct": 334.2
+    },
+    {
+      "date": "2026-12-04",
+      "nextDate": "2026-12-05",
+      "comm": "sugarcane(گنڈ یری)",
+      "buyCity": "Jhang",
+      "sellCity": "Sahiwal",
+      "buyP": 650,
+      "predictedSellP": 12000,
+      "actualSellP": 11875,
+      "predictedNet": 11350,
+      "actualNet": 11225,
+      "spPct": 1746.2
+    },
+    {
+      "date": "2026-12-04",
+      "nextDate": "2026-12-05",
+      "comm": "sugarcane(گنڈ یری)",
+      "buyCity": "Jhang",
+      "sellCity": "Okara",
+      "buyP": 650,
+      "predictedSellP": 11750,
+      "actualSellP": 11750,
+      "predictedNet": 11100,
+      "actualNet": 11100,
+      "spPct": 1707.7
+    },
+    {
+      "date": "2026-12-04",
+      "nextDate": "2026-12-05",
+      "comm": "sugarcane(گنڈ یری)",
+      "buyCity": "Jhang",
+      "sellCity": "Vehari",
+      "buyP": 650,
+      "predictedSellP": 10300,
+      "actualSellP": 10300,
+      "predictedNet": 9650,
+      "actualNet": 9650,
+      "spPct": 1484.6
+    },
+    {
+      "date": "2026-12-04",
+      "nextDate": "2026-12-05",
+      "comm": "sugarcane(گنڈ یری)",
+      "buyCity": "Jhang",
+      "sellCity": "TALAGANG",
+      "buyP": 650,
+      "predictedSellP": 10100,
+      "actualSellP": 10100,
+      "predictedNet": 9450,
+      "actualNet": 9450,
+      "spPct": 1453.8
+    },
+    {
+      "date": "2026-12-04",
+      "nextDate": "2026-12-05",
+      "comm": "sugarcane(گنڈ یری)",
+      "buyCity": "Jhang",
+      "sellCity": "Chakwal",
+      "buyP": 650,
+      "predictedSellP": 9750,
+      "actualSellP": 9650,
+      "predictedNet": 9100,
+      "actualNet": 9000,
+      "spPct": 1400
+    },
+    {
+      "date": "2026-12-04",
+      "nextDate": "2026-12-05",
+      "comm": "sugarcane(گنڈ یری)",
+      "buyCity": "Jhang",
+      "sellCity": "PakPattan",
+      "buyP": 650,
+      "predictedSellP": 9550,
+      "actualSellP": 9550,
+      "predictedNet": 8900,
+      "actualNet": 8900,
+      "spPct": 1369.2
     }
   ]
 }
